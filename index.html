@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineArchive — Personal Movie, TV Series &amp; Anime Library</title>
+  <meta name="description" content="Personal IMDb-style entertainment library of watched movies, TV series, and anime.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-genre-theme="default">
+  <div class="atmosphere-layer" aria-hidden="true">
+    <div class="film-grain"></div>
+    <div class="vignette-overlay"></div>
+
+    <!-- Default / Cinema Vector Backdrop -->
+    <svg class="theme-vector theme-vector--default" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <radialGradient id="projBeam" cx="50%" cy="0%" r="70%">
+          <stop offset="0%" stop-color="currentColor" stop-opacity="0.16"/>
+          <stop offset="100%" stop-color="currentColor" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <polygon points="580,0 860,0 1320,900 120,900" fill="url(#projBeam)"/>
+      <circle cx="720" cy="450" r="360" fill="none" stroke="currentColor" stroke-width="0.6" stroke-dasharray="4 10" opacity="0.22"/>
+      <circle cx="720" cy="450" r="480" fill="none" stroke="currentColor" stroke-width="0.5" opacity="0.12"/>
+    </svg>
+
+    <!-- Horror Vector Backdrop: Dead branches, cracked corner web, eerie moon halo & mist -->
+    <svg class="theme-vector theme-vector--horror" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <radialGradient id="bloodMoon" cx="82%" cy="18%" r="28%">
+          <stop offset="0%" stop-color="#dc2626" stop-opacity="0.22"/>
+          <stop offset="55%" stop-color="#7f1d1d" stop-opacity="0.08"/>
+          <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect width="1440" height="900" fill="url(#bloodMoon)"/>
+      <!-- Blood moon & occult rings -->
+      <circle cx="1180" cy="160" r="64" fill="none" stroke="#ef4444" stroke-width="1" opacity="0.25"/>
+      <circle cx="1180" cy="160" r="88" fill="none" stroke="#991b1b" stroke-width="0.7" stroke-dasharray="3 7" opacity="0.28"/>
+      <!-- Top-left fractured web / scratch lines -->
+      <g stroke="#dc2626" stroke-width="0.8" fill="none" opacity="0.22">
+        <path d="M0,0 L210,140 M0,0 L120,240 M0,0 L290,55 M0,0 L45,290"/>
+        <path d="M60,40 Q85,80 40,120 M115,76 Q145,135 80,185 M170,112 Q205,185 110,240"/>
+      </g>
+      <!-- Bottom-left gnarled dead branches -->
+      <g stroke="#7f1d1d" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.32">
+        <path d="M-20,910 C40,780 90,700 175,610"/>
+        <path d="M85,720 C120,670 185,660 245,620"/>
+        <path d="M135,655 C140,600 165,555 205,515"/>
+        <path d="M40,805 C95,785 145,795 190,775"/>
+      </g>
+      <!-- Bottom-right jagged gothic spires / dead branches -->
+      <g stroke="#991b1b" stroke-width="1.6" stroke-linecap="round" fill="none" opacity="0.26">
+        <path d="M1460,910 C1380,785 1310,715 1235,635"/>
+        <path d="M1345,745 C1295,710 1245,715 1190,680"/>
+        <path d="M1285,685 C1275,630 1245,585 1200,550"/>
+      </g>
+      <!-- Subtle scratch marks -->
+      <g stroke="#ef4444" stroke-width="1.1" opacity="0.16">
+        <path d="M640,120 L668,205 M658,112 L686,200 M676,122 L702,196"/>
+      </g>
+    </svg>
+
+    <!-- Sci-Fi Vector Backdrop: Orbital rings & cyber grid -->
+    <svg class="theme-vector theme-vector--sci-fi" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <g stroke="currentColor" fill="none" opacity="0.2">
+        <ellipse cx="720" cy="450" rx="560" ry="180" stroke-width="0.9" transform="rotate(-12 720 450)"/>
+        <ellipse cx="720" cy="450" rx="440" ry="130" stroke-width="0.7" stroke-dasharray="6 8" transform="rotate(14 720 450)"/>
+        <line x1="0" y1="760" x2="1440" y2="760" stroke-width="0.6"/>
+        <line x1="0" y1="810" x2="1440" y2="810" stroke-width="0.6"/>
+        <line x1="0" y1="860" x2="1440" y2="860" stroke-width="0.6"/>
+      </g>
+    </svg>
+
+    <!-- Thriller Vector Backdrop: Noir blinds & radar arcs -->
+    <svg class="theme-vector theme-vector--thriller" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <g stroke="currentColor" fill="none" opacity="0.16">
+        <path d="M0,140 L1440,60 M0,220 L1440,140 M0,300 L1440,220 M0,380 L1440,300" stroke-width="1"/>
+        <circle cx="1220" cy="700" r="220" stroke-width="0.8" stroke-dasharray="4 6"/>
+        <circle cx="1220" cy="700" r="320" stroke-width="0.6"/>
+      </g>
+    </svg>
+
+    <!-- Fantasy Vector Backdrop: Celestial astrolabe -->
+    <svg class="theme-vector theme-vector--fantasy" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <g stroke="currentColor" fill="none" opacity="0.18">
+        <circle cx="1180" cy="220" r="190" stroke-width="0.9"/>
+        <circle cx="1180" cy="220" r="140" stroke-width="0.7" stroke-dasharray="3 6"/>
+        <polygon points="1180,50 1230,220 1180,390 1130,220" stroke-width="0.7"/>
+        <polygon points="1010,220 1180,170 1350,220 1180,270" stroke-width="0.7"/>
+      </g>
+    </svg>
+
+    <!-- Action / Animation / Romance / Comedy / Mystery / Drama subtle vectors -->
+    <svg class="theme-vector theme-vector--action" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <g stroke="currentColor" fill="none" opacity="0.16">
+        <path d="M-40,780 L520,220 M80,880 L640,320 M920,880 L1480,320" stroke-width="1.2"/>
+      </g>
+    </svg>
+
+    <svg class="theme-vector theme-vector--animation" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <g stroke="currentColor" fill="none" opacity="0.18">
+        <polygon points="220,160 280,260 160,260" stroke-width="1"/>
+        <circle cx="1220" cy="240" r="95" stroke-width="0.9" stroke-dasharray="5 7"/>
+        <rect x="1110" y="640" width="120" height="120" rx="18" transform="rotate(18 1170 700)" stroke-width="0.9"/>
+      </g>
+    </svg>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">◈</span>
+        <div>
+          <h1 class="brand-title">CineArchive</h1>
+          <p class="brand-subtitle">Personal Watchlist &amp; Viewing Chronicle</p>
+        </div>
+      </div>
+
+      <div class="header-meta">
+        <span class="theme-indicator" id="active-theme-badge">
+          <span class="theme-dot" aria-hidden="true"></span>
+          <span id="active-theme-label">Cinematic Dark</span>
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <!-- Overview Statistics Dashboard -->
+    <section class="stats-section" aria-label="Library statistics">
+      <div class="stats-grid" id="stats-grid">
+        <div class="stat-card stat-card--primary">
+          <span class="stat-label">Total Watched</span>
+          <strong class="stat-value" id="stat-total-titles">—</strong>
+          <span class="stat-sub" id="stat-duplicates-note">Unique titles</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Movies</span>
+          <strong class="stat-value" id="stat-movies">—</strong>
+          <span class="stat-sub">Feature films</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">TV Series</span>
+          <strong class="stat-value" id="stat-series">—</strong>
+          <span class="stat-sub">Live-action &amp; mini</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Anime</span>
+          <strong class="stat-value" id="stat-anime">—</strong>
+          <span class="stat-sub">Series</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Seasons &amp; Eps</span>
+          <strong class="stat-value" id="stat-seasons-eps">—</strong>
+          <span class="stat-sub" id="stat-eps-sub">Episodes watched</span>
+        </div>
+        <div class="stat-card stat-card--wide">
+          <span class="stat-label">Total Watch Time</span>
+          <strong class="stat-value" id="stat-watch-hours">—</strong>
+          <span class="stat-sub" id="stat-watch-days">—</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Avg IMDb</span>
+          <strong class="stat-value" id="stat-avg-rating">—</strong>
+          <span class="stat-sub" id="stat-rated-count">Verified ratings</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Search, Filters & Sorting -->
+    <search class="controls-section" aria-label="Search and filter library">
+      <div class="controls-top">
+        <div class="search-box">
+          <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input
+            type="search"
+            id="search-input"
+            class="search-input"
+            placeholder="Search titles, directors, cast, franchises..."
+            aria-label="Search titles, directors, cast, or franchises"
+            autocomplete="off"
+          >
+        </div>
+
+        <div class="type-tabs" role="group" aria-label="Content type">
+          <button type="button" class="type-pill is-active" data-type="all">All</button>
+          <button type="button" class="type-pill" data-type="movie">Movies</button>
+          <button type="button" class="type-pill" data-type="series">TV Series</button>
+          <button type="button" class="type-pill" data-type="anime">Anime</button>
+        </div>
+
+        <div class="sort-wrap">
+          <label for="sort-select" class="sr-only">Sort titles by</label>
+          <select id="sort-select" class="control-select">
+            <option value="recent-added">Recently Added</option>
+            <option value="recent-watched">Recently Watched</option>
+            <option value="year-desc">Newest Release Year</option>
+            <option value="year-asc">Oldest Release Year</option>
+            <option value="rating-desc">IMDb Rating: High → Low</option>
+            <option value="rating-asc">IMDb Rating: Low → High</option>
+            <option value="alpha-asc">Alphabetical (A → Z)</option>
+            <option value="runtime-desc">Runtime / Duration</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Genre Atmosphere Pills (Multi-select) -->
+      <div class="genre-bar">
+        <span class="genre-bar-label">Genre Atmosphere</span>
+        <div class="genre-pills" id="genre-pills" role="group" aria-label="Filter by genre"></div>
+      </div>
+
+      <!-- Secondary Facet Filters -->
+      <div class="facets-row">
+        <div class="facet-group">
+          <label for="filter-year" class="facet-label">Year</label>
+          <select id="filter-year" class="control-select control-select--sm">
+            <option value="">All Years</option>
+          </select>
+        </div>
+
+        <div class="facet-group">
+          <label for="filter-director" class="facet-label">Director / Creator</label>
+          <select id="filter-director" class="control-select control-select--sm">
+            <option value="">All Directors</option>
+          </select>
+        </div>
+
+        <div class="facet-group">
+          <label for="filter-actor" class="facet-label">Cast Member</label>
+          <select id="filter-actor" class="control-select control-select--sm">
+            <option value="">All Actors</option>
+          </select>
+        </div>
+
+        <div class="facet-group">
+          <label for="filter-rating" class="facet-label">Min IMDb</label>
+          <select id="filter-rating" class="control-select control-select--sm">
+            <option value="">Any Rating</option>
+            <option value="8.5">8.5+</option>
+            <option value="8.0">8.0+</option>
+            <option value="7.5">7.5+</option>
+            <option value="7.0">7.0+</option>
+            <option value="6.0">6.0+</option>
+          </select>
+        </div>
+
+        <div class="facet-group">
+          <label for="filter-language" class="facet-label">Language</label>
+          <select id="filter-language" class="control-select control-select--sm">
+            <option value="">All Languages</option>
+          </select>
+        </div>
+
+        <button type="button" id="reset-filters-btn" class="reset-btn" hidden>Reset Filters</button>
+      </div>
+
+      <div class="results-bar">
+        <p class="results-count" id="results-count" aria-live="polite">Loading library...</p>
+        <label class="toggle-duplicates">
+          <input type="checkbox" id="toggle-show-duplicates" checked>
+          <span>Show duplicate entries</span>
+        </label>
+      </div>
+    </search>
+
+    <!-- Main Poster Grid -->
+    <section class="library-section" aria-label="Poster library">
+      <div class="poster-grid" id="poster-grid"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <p class="empty-title">No titles match your current filters</p>
+        <p class="empty-desc">Try clearing a genre, adjusting the IMDb rating threshold, or broadening your search.</p>
+        <button type="button" class="btn-primary" id="empty-reset-btn">Clear all filters</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>CineArchive &bull; Built from your 40-page personal watchlist (Updated 2 May 2026) &bull; Static HTML/CSS/JS</p>
+  </footer>
+
+  <!-- Detailed Title Modal -->
+  <dialog id="detail-dialog" class="detail-dialog" closedby="any" aria-labelledby="detail-title">
+    <div class="dialog-shell">
+      <button type="button" id="dialog-close-btn" class="dialog-close" aria-label="Close title details">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M18 6 6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+      <div id="detail-content" class="detail-content"></div>
+    </div>
+  </dialog>
+
+  <script src="movies.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
