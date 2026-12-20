@@ -30799,7 +30799,409 @@ const movieLibrary = [
     "watchedDate": null,
     "personalRating": null,
     "viewingSessions": 1
-  }
+  },
+  {
+  id: "loki-2021",
+  imdbId: "tt9140554",
+  title: "Loki",
+  type: "series",
+  year: 2021,
+  endYear: 2023,
+  releaseDate: "June 9, 2021",
+  genres: ["Action", "Adventure", "Fantasy", "Sci-Fi"],
+  director: "Michael Waldron",
+  cast: [
+    "Tom Hiddleston",
+    "Owen Wilson",
+    "Sophia Di Martino",
+    "Gugu Mbatha-Raw",
+    "Wunmi Mosaku",
+    "Eugene Cordero",
+    "Tara Strong",
+    "Ke Huy Quan",
+    "Jonathan Majors"
+  ],
+  runtime: null,
+  imdbRating: 8.2,
+  poster: "https://m.media-amazon.com/images/M/MV5BYzA2YjM2ZWQtYTZhMS00OTI3LTlhYzQtZjBiZWZkMDdlNjA5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+  language: "English",
+  country: "United States",
+  franchise: "Marvel Cinematic Universe",
+  sourceSection: "TV Series",
+  isDuplicate: false,
+  duplicateOf: null,
+  duplicateNote: null,
+  note: null,
+  dateAdded: "2026-12-20",
+  watchedDate: "2026-12-20",
+  personalRating: null,
+  totalSeasons: 2,
+  totalEpisodes: 12,
+  episodeRuntimeDisplay: "~50 min",
+  confirmedWatchedMinutes: 602,
+  estimatedTotalMinutes: 602,
+  episodeDataVerified: true,
+  seasons: [
+    {
+      seasonNumber: 1,
+      episodeCount: 6,
+      episodes: [
+        { episodeNumber: 1, name: "Glorious Purpose", runtime: 51, imdbRating: 8.6, watched: true },
+        { episodeNumber: 2, name: "The Variant", runtime: 54, imdbRating: 8.7, watched: true },
+        { episodeNumber: 3, name: "Lamentis", runtime: 42, imdbRating: 7.7, watched: true },
+        { episodeNumber: 4, name: "The Nexus Event", runtime: 48, imdbRating: 9.0, watched: true },
+        { episodeNumber: 5, name: "Journey into Mystery", runtime: 49, imdbRating: 8.9, watched: true },
+        { episodeNumber: 6, name: "For All Time. Always.", runtime: 46, imdbRating: 8.7, watched: true }
+      ]
+    },
+    {
+      seasonNumber: 2,
+      episodeCount: 6,
+      episodes: [
+        { episodeNumber: 1, name: "Ouroboros", runtime: 48, imdbRating: 8.2, watched: true },
+        { episodeNumber: 2, name: "Breaking Brad", runtime: 52, imdbRating: 7.6, watched: true },
+        { episodeNumber: 3, name: "1893", runtime: 56, imdbRating: 7.7, watched: true },
+        { episodeNumber: 4, name: "Heart of the TVA", runtime: 51, imdbRating: 8.6, watched: true },
+        { episodeNumber: 5, name: "Science/Fiction", runtime: 47, imdbRating: 8.8, watched: true },
+        { episodeNumber: 6, name: "Glorious Purpose", runtime: 58, imdbRating: 9.5, watched: true }
+      ]
+    }
+  ]
+},
+{
+  id: "eternals-2021",
+  imdbId: "tt9032400",
+  title: "Eternals",
+  type: "movie",
+  year: 2021,
+  endYear: null,
+  releaseDate: "November 5, 2021",
+  genres: ["Action", "Adventure", "Fantasy", "Sci-Fi"],
+  director: "Chloé Zhao",
+  cast: [
+    "Gemma Chan",
+    "Richard Madden",
+    "Angelina Jolie",
+    "Salma Hayek",
+    "Kumail Nanjiani",
+    "Lia McHugh",
+    "Brian Tyree Henry",
+    "Lauren Ridloff",
+    "Barry Keoghan",
+    "Don Lee",
+    "Kit Harington"
+  ],
+  runtime: 156,
+  imdbRating: 6.2,
+  poster: "https://m.media-amazon.com/images/M/MV5BZTBiZjI2M2UtZTNiNy00NmU4LWJiMjYtZjk4MDIzMzhlMjFlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+  language: "English",
+  country: "United States",
+  franchise: "Marvel Cinematic Universe",
+  sourceSection: "Standalone Movies",
+  isDuplicate: false,
+  duplicateOf: null,
+  duplicateNote: null,
+  note: null,
+  dateAdded: "2026-12-20",
+  watchedDate: "2026-12-20",
+  personalRating: null,
+  viewingSessions: 1
+},
+{
+  id: "shang-chi-and-the-legend-of-the-ten-rings-2021",
+  imdbId: "tt9376612",
+  title: "Shang-Chi and the Legend of the Ten Rings",
+  type: "movie",
+  year: 2021,
+  endYear: null,
+  releaseDate: "September 3, 2021",
+  genres: ["Action", "Adventure", "Fantasy", "Sci-Fi"],
+  director: "Destin Daniel Cretton",
+  cast: [
+    "Simu Liu",
+    "Awkwafina",
+    "Tony Leung Chiu-wai",
+    "Meng'er Zhang",
+    "Fala Chen",
+    "Michelle Yeoh",
+    "Ben Kingsley",
+    "Benedict Wong",
+    "Florian Munteanu"
+  ],
+  runtime: 132,
+  imdbRating: 7.4,
+  poster: "https://m.media-amazon.com/images/M/MV5BNTM3YmVkZmYtY2MxOS00MjliLTk1MDEtYzE0OTU4MWI4ZmIxXkEyXkFqcGc@._V1_.jpg",
+  language: "English",
+  country: "United States",
+  franchise: "Marvel Cinematic Universe",
+  sourceSection: "Standalone Movies",
+  isDuplicate: false,
+  duplicateOf: null,
+  duplicateNote: null,
+  note: null,
+  dateAdded: "2026-12-20",
+  watchedDate: "2026-12-20",
+  personalRating: null,
+  viewingSessions: 1
+},
+{
+  id: "evil-2019",
+  imdbId: "tt9055008",
+  title: "Evil",
+  type: "series",
+  year: 2019,
+  endYear: 2024,
+  releaseDate: "September 26, 2019",
+  genres: ["Crime", "Drama", "Horror", "Mystery", "Thriller"],
+  director: "Michelle King, Robert King",
+  cast: [
+    "Katja Herbers",
+    "Mike Colter",
+    "Aasif Mandvi",
+    "Michael Emerson",
+    "Christine Lahti",
+    "Kurt Fuller",
+    "Andrea Martin",
+    "Brooklyn Shuck",
+    "Skylar Gray",
+    "Maddy Crocco",
+    "Dalya Knapp"
+  ],
+  runtime: null,
+  imdbRating: 7.8,
+  poster: "https://m.media-amazon.com/images/M/MV5BYmZjYzZmNzktZWU0My00MWRhLWJhZGEtYWRiNjA1YjA1MGMxXkEyXkFqcGc@._V1_.jpg",
+  language: "English",
+  country: "United States",
+  franchise: null,
+  sourceSection: "TV Series",
+  isDuplicate: false,
+  duplicateOf: null,
+  duplicateNote: null,
+  note: null,
+  dateAdded: "2026-12-20",
+  watchedDate: "2026-12-20",
+  personalRating: null,
+  totalSeasons: 4,
+  totalEpisodes: 50,
+  episodeRuntimeDisplay: "~47 min",
+  confirmedWatchedMinutes: 2349,
+  estimatedTotalMinutes: 2349,
+  episodeDataVerified: true,
+  seasons: [
+    {
+      seasonNumber: 1,
+      episodeCount: 13,
+      episodes: [
+        { episodeNumber: 1, name: "Pilot", runtime: 43, imdbRating: 7.9, watched: true },
+        { episodeNumber: 2, name: "177 Minutes", runtime: 43, imdbRating: 7.7, watched: true },
+        { episodeNumber: 3, name: "3 Stars", runtime: 43, imdbRating: 7.7, watched: true },
+        { episodeNumber: 4, name: "Rose390", runtime: 43, imdbRating: 7.9, watched: true },
+        { episodeNumber: 5, name: "October 31", runtime: 43, imdbRating: 8.1, watched: true },
+        { episodeNumber: 6, name: "Let x = 9", runtime: 43, imdbRating: 7.6, watched: true },
+        { episodeNumber: 7, name: "Vatican III", runtime: 43, imdbRating: 7.8, watched: true },
+        { episodeNumber: 8, name: "2 Fathers", runtime: 43, imdbRating: 7.7, watched: true },
+        { episodeNumber: 9, name: "Exorcism Part 2", runtime: 43, imdbRating: 7.6, watched: true },
+        { episodeNumber: 10, name: "7 Swans a Singin'", runtime: 43, imdbRating: 7.9, watched: true },
+        { episodeNumber: 11, name: "Room 320", runtime: 43, imdbRating: 8.3, watched: true },
+        { episodeNumber: 12, name: "Justice x 2", runtime: 43, imdbRating: 7.9, watched: true },
+        { episodeNumber: 13, name: "Book 27", runtime: 43, imdbRating: 8.3, watched: true }
+      ]
+    },
+    {
+      seasonNumber: 2,
+      episodeCount: 13,
+      episodes: [
+        { episodeNumber: 1, name: "N Is for Night Terrors", runtime: 48, imdbRating: 8.0, watched: true },
+        { episodeNumber: 2, name: "A Is for Angel", runtime: 48, imdbRating: 7.7, watched: true },
+        { episodeNumber: 3, name: "F Is for Fire", runtime: 48, imdbRating: 7.8, watched: true },
+        { episodeNumber: 4, name: "E Is for Elevator", runtime: 48, imdbRating: 8.3, watched: true },
+        { episodeNumber: 5, name: "Z Is for Zombies", runtime: 48, imdbRating: 7.7, watched: true },
+        { episodeNumber: 6, name: "C Is for Cop", runtime: 48, imdbRating: 7.5, watched: true },
+        { episodeNumber: 7, name: "S Is for Silence", runtime: 48, imdbRating: 8.5, watched: true },
+        { episodeNumber: 8, name: "B Is for Brain", runtime: 48, imdbRating: 7.9, watched: true },
+        { episodeNumber: 9, name: "U Is for U.F.O.", runtime: 48, imdbRating: 7.7, watched: true },
+        { episodeNumber: 10, name: "O Is for Ovaphobia", runtime: 48, imdbRating: 8.0, watched: true },
+        { episodeNumber: 11, name: "I Is for IRS", runtime: 48, imdbRating: 8.1, watched: true },
+        { episodeNumber: 12, name: "D Is for Doll", runtime: 48, imdbRating: 8.3, watched: true },
+        { episodeNumber: 13, name: "C Is for Cannibal", runtime: 48, imdbRating: 8.5, watched: true }
+      ]
+    },
+    {
+      seasonNumber: 3,
+      episodeCount: 10,
+      episodes: [
+        { episodeNumber: 1, name: "The Demon of Death", runtime: 48, imdbRating: 8.2, watched: true },
+        { episodeNumber: 2, name: "The Demon of Memes", runtime: 48, imdbRating: 7.9, watched: true },
+        { episodeNumber: 3, name: "The Demon of Sex", runtime: 48, imdbRating: 7.8, watched: true },
+        { episodeNumber: 4, name: "The Demon of the Road", runtime: 48, imdbRating: 8.2, watched: true },
+        { episodeNumber: 5, name: "The Angel of Warning", runtime: 48, imdbRating: 8.1, watched: true },
+        { episodeNumber: 6, name: "The Demon of Algorithms", runtime: 48, imdbRating: 8.0, watched: true },
+        { episodeNumber: 7, name: "The Demon of Cults", runtime: 48, imdbRating: 7.9, watched: true },
+        { episodeNumber: 8, name: "The Demon of Parenthood", runtime: 48, imdbRating: 8.1, watched: true },
+        { episodeNumber: 9, name: "The Demon of Money", runtime: 48, imdbRating: 8.0, watched: true },
+        { episodeNumber: 10, name: "The Demon of the End", runtime: 48, imdbRating: 8.4, watched: true }
+      ]
+    },
+    {
+      seasonNumber: 4,
+      episodeCount: 14,
+      episodes: [
+        { episodeNumber: 1, name: "How to Split an Atom", runtime: 49, imdbRating: 8.1, watched: true },
+        { episodeNumber: 2, name: "How to Train a Dog", runtime: 49, imdbRating: 7.9, watched: true },
+        { episodeNumber: 3, name: "How to Slaughter a Pig", runtime: 49, imdbRating: 8.2, watched: true },
+        { episodeNumber: 4, name: "How to Build a Coffin", runtime: 49, imdbRating: 8.1, watched: true },
+        { episodeNumber: 5, name: "How to Fly an Airplane", runtime: 49, imdbRating: 8.3, watched: true },
+        { episodeNumber: 6, name: "How to Dance in Three Easy Steps", runtime: 49, imdbRating: 7.9, watched: true },
+        { episodeNumber: 7, name: "How to Bandage a Wound", runtime: 49, imdbRating: 8.0, watched: true },
+        { episodeNumber: 8, name: "How to Save a Life", runtime: 49, imdbRating: 8.2, watched: true },
+        { episodeNumber: 9, name: "How to Build...", runtime: 49, imdbRating: 8.0, watched: true },
+        { episodeNumber: 10, name: "How to Survive a Storm", runtime: 49, imdbRating: 8.4, watched: true },
+        { episodeNumber: 11, name: "Fear of the Future", runtime: 49, imdbRating: 8.1, watched: true },
+        { episodeNumber: 12, name: "Fear of the Other", runtime: 49, imdbRating: 8.2, watched: true },
+        { episodeNumber: 13, name: "Fear of the Unholy", runtime: 49, imdbRating: 8.4, watched: true },
+        { episodeNumber: 14, name: "Fear of the End", runtime: 49, imdbRating: 8.3, watched: true }
+      ]
+    }
+  ]
+},  
+{
+  id: "sherlock-2010",
+  imdbId: "tt1475582",
+  title: "Sherlock",
+  type: "series",
+  year: 2010,
+  endYear: 2017,
+  releaseDate: "July 25, 2010",
+  genres: ["Crime", "Drama", "Mystery", "Thriller"],
+  director: "Mark Gatiss, Steven Moffat",
+  cast: [
+    "Benedict Cumberbatch",
+    "Martin Freeman",
+    "Una Stubbs",
+    "Rupert Graves",
+    "Louise Brealey",
+    "Mark Gatiss",
+    "Andrew Scott",
+    "Amanda Abbington"
+  ],
+  runtime: null,
+  imdbRating: 9.0,
+  poster: "https://m.media-amazon.com/images/M/MV5BMjRhZDdjMDYtMTg5Yy00NGI4LWI3ZDgtYjNkNDc4MzJkNDRjXkEyXkFqcGc@._V1_.jpg",
+  language: "English",
+  country: "United Kingdom",
+  franchise: null,
+  sourceSection: "TV Series",
+  isDuplicate: false,
+  duplicateOf: null,
+  duplicateNote: null,
+  note: null,
+  dateAdded: "2026-12-20",
+  watchedDate: "2026-12-20",
+  personalRating: null,
+  totalSeasons: 4,
+  totalEpisodes: 12,
+  episodeRuntimeDisplay: "~89 min",
+  confirmedWatchedMinutes: 1063,
+  estimatedTotalMinutes: 1063,
+  episodeDataVerified: true,
+  seasons: [
+    {
+      seasonNumber: 1,
+      episodeCount: 3,
+      episodes: [
+        { episodeNumber: 1, name: "A Study in Pink", runtime: 88, imdbRating: 8.9, watched: true },
+        { episodeNumber: 2, name: "The Blind Banker", runtime: 88, imdbRating: 7.9, watched: true },
+        { episodeNumber: 3, name: "The Great Game", runtime: 89, imdbRating: 9.0, watched: true }
+      ]
+    },
+    {
+      seasonNumber: 2,
+      episodeCount: 3,
+      episodes: [
+        { episodeNumber: 1, name: "A Scandal in Belgravia", runtime: 89, imdbRating: 9.4, watched: true },
+        { episodeNumber: 2, name: "The Hounds of Baskerville", runtime: 88, imdbRating: 8.3, watched: true },
+        { episodeNumber: 3, name: "The Reichenbach Fall", runtime: 88, imdbRating: 9.6, watched: true }
+      ]
+    },
+    {
+      seasonNumber: 3,
+      episodeCount: 3,
+      episodes: [
+        { episodeNumber: 1, name: "The Empty Hearse", runtime: 88, imdbRating: 8.8, watched: true },
+        { episodeNumber: 2, name: "The Sign of Three", runtime: 89, imdbRating: 8.9, watched: true },
+        { episodeNumber: 3, name: "His Last Vow", runtime: 89, imdbRating: 9.2, watched: true }
+      ]
+    },
+    {
+      seasonNumber: 4,
+      episodeCount: 3,
+      episodes: [
+        { episodeNumber: 1, name: "The Six Thatchers", runtime: 88, imdbRating: 7.6, watched: true },
+        { episodeNumber: 2, name: "The Lying Detective", runtime: 89, imdbRating: 9.0, watched: true },
+        { episodeNumber: 3, name: "The Final Problem", runtime: 90, imdbRating: 8.1, watched: true }
+      ]
+    }
+  ]
+},
+{
+  id: "wandavision-2021",
+  imdbId: "tt9140560",
+  title: "WandaVision",
+  type: "series",
+  year: 2021,
+  endYear: 2021,
+  releaseDate: "January 15, 2021",
+  genres: ["Action", "Comedy", "Drama", "Fantasy", "Mystery", "Sci-Fi"],
+  director: "Jac Schaeffer",
+  cast: [
+    "Elizabeth Olsen",
+    "Paul Bettany",
+    "Kathryn Hahn",
+    "Teyonah Parris",
+    "Randall Park",
+    "Kat Dennings",
+    "Debra Jo Rupp",
+    "Fred Melamed",
+    "Evan Peters"
+  ],
+  runtime: null,
+  imdbRating: 7.9,
+  poster: "https://m.media-amazon.com/images/M/MV5BZTMxMmM1ODItMTZiMS00NjI1LWEwODctMjQ4ZjY4ODliNDI0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+  language: "English",
+  country: "United States",
+  franchise: "Marvel Cinematic Universe",
+  sourceSection: "TV Series",
+  isDuplicate: false,
+  duplicateOf: null,
+  duplicateNote: null,
+  note: null,
+  dateAdded: "2026-12-20",
+  watchedDate: "2026-12-20",
+  personalRating: null,
+  totalSeasons: 1,
+  totalEpisodes: 9,
+  episodeRuntimeDisplay: "~39 min",
+  confirmedWatchedMinutes: 350,
+  estimatedTotalMinutes: 350,
+  episodeDataVerified: true,
+  seasons: [
+    {
+      seasonNumber: 1,
+      episodeCount: 9,
+      episodes: [
+        { episodeNumber: 1, name: "Filmed Before a Live Studio Audience", runtime: 30, imdbRating: 7.3, watched: true },
+        { episodeNumber: 2, name: "Don't Touch That Dial", runtime: 37, imdbRating: 7.6, watched: true },
+        { episodeNumber: 3, name: "Now in Color", runtime: 33, imdbRating: 8.0, watched: true },
+        { episodeNumber: 4, name: "We Interrupt This Program", runtime: 35, imdbRating: 8.7, watched: true },
+        { episodeNumber: 5, name: "On a Very Special Episode...", runtime: 42, imdbRating: 8.9, watched: true },
+        { episodeNumber: 6, name: "All-New Halloween Spooktacular!", runtime: 38, imdbRating: 8.7, watched: true },
+        { episodeNumber: 7, name: "Breaking the Fourth Wall", runtime: 38, imdbRating: 8.3, watched: true },
+        { episodeNumber: 8, name: "Previously On", runtime: 47, imdbRating: 8.9, watched: true },
+        { episodeNumber: 9, name: "The Series Finale", runtime: 50, imdbRating: 8.3, watched: true }
+      ]
+    }
+  ]
+}
 ];
 
 const animatedCollections = [
