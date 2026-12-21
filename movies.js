@@ -5,8 +5,8 @@
 // ============================================================================
 
 const movieLibrary = [
-  {
     "id": "everything-everywhere-all-at-once-2022",
+  {
     "imdbId": "tt6710474",
     "title": "Everything Everywhere All at Once",
     "type": "movie",
@@ -34459,7 +34459,266 @@ const movieLibrary = [
     "watchedDate": null,
     "personalRating": null,
     "viewingSessions": null
-  }
+  },
+{
+  "id": "locke-and-key-2020",
+  "imdbId": "tt3007572",
+  "title": "Locke & Key",
+  "type": "series",
+  "year": 2020,
+  "endYear": 2022,
+  "releaseDate": "February 7, 2020",
+  "genres": [
+    "Drama",
+    "Fantasy",
+    "Horror"
+  ],
+  "director": "Meredith Averill, Aron Eli Coleite and Carlton Cuse",
+  "cast": [
+    "Darby Stanchfield",
+    "Connor Jessup",
+    "Emilia Jones",
+    "Jackson Robert Scott",
+    "Laysla De Oliveira",
+    "Griffin Gluck"
+  ],
+  "runtime": null,
+  "imdbRating": 7.3,
+  "poster": "https://m.media-amazon.com/images/M/MV5BNDg3YzU0YzItNTAwNC00MjNkLThhZmItNDI3NWY3ZDdhN2Q2XkEyXkFqcGc@._V1_.jpg",
+  "language": "English",
+  "country": "United States",
+  "franchise": null,
+  "sourceSection": "TV Series",
+  "isDuplicate": false,
+  "duplicateOf": null,
+  "duplicateNote": null,
+  "note": null,
+  "dateAdded": "2026-12-20",
+  "watchedDate": null,
+  "personalRating": null,
+  "totalSeasons": 3,
+  "totalEpisodes": 28,
+  "episodeRuntimeDisplay": "~46 min",
+  "confirmedWatchedMinutes": null,
+  "estimatedTotalMinutes": 1298,
+  "episodeDataVerified": true,
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "episodeCount": 10,
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "name": "Welcome to Matheson",
+          "runtime": 57,
+          "imdbRating": 7.4,
+          "watched": null
+        },
+        {
+          "episodeNumber": 2,
+          "name": "Trapper / Keeper",
+          "runtime": 50,
+          "imdbRating": 7.3,
+          "watched": null
+        },
+        {
+          "episodeNumber": 3,
+          "name": "Head Games",
+          "runtime": 44,
+          "imdbRating": 7.7,
+          "watched": null
+        },
+        {
+          "episodeNumber": 4,
+          "name": "The Keepers of the Keys",
+          "runtime": 44,
+          "imdbRating": 7.5,
+          "watched": null
+        },
+        {
+          "episodeNumber": 5,
+          "name": "Family Tree",
+          "runtime": 50,
+          "imdbRating": 7.4,
+          "watched": null
+        },
+        {
+          "episodeNumber": 6,
+          "name": "The Black Door",
+          "runtime": 47,
+          "imdbRating": 7.3,
+          "watched": null
+        },
+        {
+          "episodeNumber": 7,
+          "name": "Dissection",
+          "runtime": 43,
+          "imdbRating": 7.5,
+          "watched": null
+        },
+        {
+          "episodeNumber": 8,
+          "name": "Ray of F**king Sunshine",
+          "runtime": 48,
+          "imdbRating": 7.7,
+          "watched": null
+        },
+        {
+          "episodeNumber": 9,
+          "name": "Echoes",
+          "runtime": 49,
+          "imdbRating": 7.5,
+          "watched": null
+        },
+        {
+          "episodeNumber": 10,
+          "name": "Crown of Shadows",
+          "runtime": 40,
+          "imdbRating": 7.6,
+          "watched": null
+        }
+      ]
+    },
+    {
+      "seasonNumber": 2,
+      "episodeCount": 10,
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "name": "The Premiere",
+          "runtime": 53,
+          "imdbRating": 6.8,
+          "watched": null
+        },
+        {
+          "episodeNumber": 2,
+          "name": "The Head and the Heart",
+          "runtime": 50,
+          "imdbRating": 7.3,
+          "watched": null
+        },
+        {
+          "episodeNumber": 3,
+          "name": "Small World",
+          "runtime": 51,
+          "imdbRating": 7.8,
+          "watched": null
+        },
+        {
+          "episodeNumber": 4,
+          "name": "Forget Me Not",
+          "runtime": 49,
+          "imdbRating": 7.3,
+          "watched": null
+        },
+        {
+          "episodeNumber": 5,
+          "name": "Past is Prologue",
+          "runtime": 52,
+          "imdbRating": 8,
+          "watched": null
+        },
+        {
+          "episodeNumber": 6,
+          "name": "The Maze",
+          "runtime": 43,
+          "imdbRating": 7.8,
+          "watched": null
+        },
+        {
+          "episodeNumber": 7,
+          "name": "Best Laid Plans",
+          "runtime": 47,
+          "imdbRating": 7.3,
+          "watched": null
+        },
+        {
+          "episodeNumber": 8,
+          "name": "Irons in the Fire",
+          "runtime": 50,
+          "imdbRating": 7.6,
+          "watched": null
+        },
+        {
+          "episodeNumber": 9,
+          "name": "Alpha & Omega",
+          "runtime": 50,
+          "imdbRating": 7.7,
+          "watched": null
+        },
+        {
+          "episodeNumber": 10,
+          "name": "Cliffhanger",
+          "runtime": 47,
+          "imdbRating": 7.9,
+          "watched": null
+        }
+      ]
+    },
+    {
+      "seasonNumber": 3,
+      "episodeCount": 8,
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "name": "The Snow Globe",
+          "runtime": 44,
+          "imdbRating": 7.1,
+          "watched": null
+        },
+        {
+          "episodeNumber": 2,
+          "name": "Wedding Crashers",
+          "runtime": 47,
+          "imdbRating": 6.6,
+          "watched": null
+        },
+        {
+          "episodeNumber": 3,
+          "name": "Five Minutes Past",
+          "runtime": 47,
+          "imdbRating": 6.2,
+          "watched": null
+        },
+        {
+          "episodeNumber": 4,
+          "name": "Deep Cover",
+          "runtime": 49,
+          "imdbRating": 6.8,
+          "watched": null
+        },
+        {
+          "episodeNumber": 5,
+          "name": "Siege",
+          "runtime": 37,
+          "imdbRating": 7,
+          "watched": null
+        },
+        {
+          "episodeNumber": 6,
+          "name": "Free Bird",
+          "runtime": 34,
+          "imdbRating": 6.9,
+          "watched": null
+        },
+        {
+          "episodeNumber": 7,
+          "name": "Curtain",
+          "runtime": 36,
+          "imdbRating": 7.2,
+          "watched": null
+        },
+        {
+          "episodeNumber": 8,
+          "name": "Farewell",
+          "runtime": 40,
+          "imdbRating": 7.2,
+          "watched": null
+        }
+      ]
+    }
+  ]
+}
 ];
 
 const animatedCollections = [
