@@ -5,8 +5,8 @@
 // ============================================================================
 
 const movieLibrary = [
-    "id": "everything-everywhere-all-at-once-2022",
   {
+    "id": "everything-everywhere-all-at-once-2022",
     "imdbId": "tt6710474",
     "title": "Everything Everywhere All at Once",
     "type": "movie",
