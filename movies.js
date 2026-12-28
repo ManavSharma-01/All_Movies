@@ -34718,6 +34718,142 @@ const movieLibrary = [
       ]
     }
   ]
+},
+{
+  "id": "the-banished-court-magician-aims-to-become-the-strongest-2025",
+  "imdbId": "tt36631539",
+  "title": "The Banished Court Magician Aims to Become the Strongest",
+  "type": "anime",
+  "year": 2025,
+  "endYear": null,
+  "releaseDate": "October 4, 2025",
+  "genres": [
+    "Animation",
+    "Action",
+    "Adventure",
+    "Fantasy"
+  ],
+  "director": "Ken Takahashi",
+  "cast": [
+    "Shūichirō Umeda",
+    "Yurika Kubo",
+    "Masumi Tazawa",
+    "Masaaki Mizunaka",
+    "Hikaru Midorikawa",
+    "Atsushi Abe"
+  ],
+  "runtime": null,
+  "imdbRating": 6.1,
+  "poster": "https://m.media-amazon.com/images/M/MV5BNWEyY2NiNmItMTE3My00MWM5LTgyM2QtNjdjY2QyZDY2M2VmXkEyXkFqcGc@._V1_.jpg",
+  "language": "Japanese",
+  "country": "Japan",
+  "franchise": null,
+  "sourceSection": "Anime",
+  "isDuplicate": false,
+  "duplicateOf": null,
+  "duplicateNote": null,
+  "note": null,
+  "dateAdded": "2026-12-20",
+  "watchedDate": null,
+  "personalRating": null,
+  "totalSeasons": 1,
+  "totalEpisodes": 12,
+  "episodeRuntimeDisplay": "~24 min",
+  "confirmedWatchedMinutes": null,
+  "estimatedTotalMinutes": 288,
+  "episodeDataVerified": true,
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "episodeCount": 12,
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "name": "Alec, Banished!",
+          "runtime": 24,
+          "imdbRating": 7,
+          "watched": null
+        },
+        {
+          "episodeNumber": 2,
+          "name": "Together Again",
+          "runtime": 24,
+          "imdbRating": 6.9,
+          "watched": null
+        },
+        {
+          "episodeNumber": 3,
+          "name": "Deadly Battle! The 64th Floor Boss",
+          "runtime": 24,
+          "imdbRating": 7,
+          "watched": null
+        },
+        {
+          "episodeNumber": 4,
+          "name": "The True Floor Boss",
+          "runtime": 24,
+          "imdbRating": 7.2,
+          "watched": null
+        },
+        {
+          "episodeNumber": 5,
+          "name": "The Useless Man and the Bratty Kid",
+          "runtime": 24,
+          "imdbRating": 7.2,
+          "watched": null
+        },
+        {
+          "episodeNumber": 6,
+          "name": "Alec and Yorha",
+          "runtime": 24,
+          "imdbRating": 6.8,
+          "watched": null
+        },
+        {
+          "episodeNumber": 7,
+          "name": "Labyrinth",
+          "runtime": 24,
+          "imdbRating": 6.8,
+          "watched": null
+        },
+        {
+          "episodeNumber": 8,
+          "name": "Scars",
+          "runtime": 24,
+          "imdbRating": 6.8,
+          "watched": null
+        },
+        {
+          "episodeNumber": 9,
+          "name": "Burning Blood",
+          "runtime": 24,
+          "imdbRating": 7.1,
+          "watched": null
+        },
+        {
+          "episodeNumber": 10,
+          "name": "Blademaster",
+          "runtime": 24,
+          "imdbRating": 7.3,
+          "watched": null
+        },
+        {
+          "episodeNumber": 11,
+          "name": "Beyond Limits",
+          "runtime": 24,
+          "imdbRating": 6.9,
+          "watched": null
+        },
+        {
+          "episodeNumber": 12,
+          "name": "Lasting Period",
+          "runtime": 24,
+          "imdbRating": 6.6,
+          "watched": null
+        }
+      ]
+    }
+  ]
 }
 ];
 
