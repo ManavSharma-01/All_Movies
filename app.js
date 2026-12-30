@@ -31,7 +31,7 @@
     actor: "",
     minRating: "",
     language: "",
-    sort: "recent-added",
+    sort: "alpha-asc",
     showDuplicates: true,
     personalRatings: loadPersonalRatings(),
   };
