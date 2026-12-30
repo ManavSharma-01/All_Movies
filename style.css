@@ -1983,3 +1983,131 @@ body {
 #stat-duplicates-note {
   display: none;
 }
+
+/* Remove the empty lane beside the modal content */
+.dialog-close {
+  float: none;
+  margin: 0.75rem 0.75rem -2.25rem auto;
+}
+
+.detail-hero {
+  width: 100%;
+}
+
+.detail-kicker {
+  padding-inline-end: 2.75rem;
+}
+
+/* Compact phone layout */
+@media (max-width: 700px) {
+  .header-inner {
+    padding: 0.7rem 0.85rem 0.2rem;
+  }
+
+  .brand-title {
+    font-size: 1.7rem;
+  }
+
+  .main-container {
+    padding: 0.75rem 0.8rem 2rem;
+    gap: 0.85rem;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.45rem;
+  }
+
+  .stat-card {
+    min-height: 76px;
+    padding: 0.55rem 0.5rem;
+    gap: 0.12rem;
+    border-radius: 14px;
+  }
+
+  .stat-label {
+    font-size: 0.6rem;
+    letter-spacing: 0;
+    line-height: 1.1;
+  }
+
+  .stat-value {
+    font-size: clamp(1rem, 4vw, 1.3rem);
+  }
+
+  .stat-sub {
+    display: none;
+  }
+
+  .controls-section {
+    gap: 0.45rem;
+  }
+
+  .controls-top {
+    padding: 0.45rem;
+    gap: 0.4rem;
+  }
+
+  .search-input {
+    min-height: 42px;
+    font-size: 0.82rem;
+  }
+
+  .type-pill {
+    min-height: 38px;
+    font-size: 0.72rem;
+  }
+
+  .sort-wrap .control-select,
+  .filter-toggle {
+    min-height: 40px;
+    font-size: 0.75rem;
+  }
+
+  .results-bar {
+    min-height: 1rem;
+    font-size: 0.7rem;
+  }
+
+  .poster-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem 0.55rem;
+  }
+
+  .detail-dialog {
+    inline-size: calc(100dvw - 1rem);
+    max-block-size: calc(100dvh - 1rem);
+  }
+
+  .detail-hero {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 1rem;
+    gap: 0.85rem;
+  }
+
+  .detail-poster-wrap {
+    inline-size: min(170px, 58vw);
+    max-inline-size: 170px;
+    margin-inline: auto;
+  }
+
+  .detail-info {
+    inline-size: 100%;
+    min-inline-size: 0;
+  }
+
+  .detail-meta-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .meta-value {
+    overflow-wrap: anywhere;
+  }
+}
+
+/* Keep two poster columns even on the narrowest phones */
+@media (max-width: 390px) {
+  .poster-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
