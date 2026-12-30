@@ -34973,7 +34973,45 @@ const movieLibrary = [
     "watchedDate": null,
     "personalRating": null,
     "viewingSessions": null
-  }
+  },
+{
+  id: "demon-slayer-kimetsu-no-yaiba-2019",
+  imdbId: "tt9335498",
+  title: "Demon Slayer: Kimetsu no Yaiba",
+  type: "anime",
+  year: 2019,
+  endYear: 2024,
+  releaseDate: "April 6, 2019",
+  genres: ["Animation", "Action", "Adventure"],
+  director: "Koyoharu Gotouge",
+  cast: ["Natsuki Hanae", "Zach Aguilar", "Abby Trott"],
+  runtime: null,
+  imdbRating: 8.5,
+  poster: "https://m.media-amazon.com/images/M/MV5BMWU1OGEwNmQtNGM3MS00YTYyLThmYmMtN2FjYzQzNzNmNTE0XkEyXkFqcGc@._V1_.jpg",
+  language: "Japanese, English",
+  country: "Japan",
+  franchise: "Demon Slayer",
+  sourceSection: "Anime",
+  isDuplicate: false,
+  duplicateOf: null,
+  duplicateNote: null,
+  note: null,
+  dateAdded: "2026-12-30",
+  watchedDate: null,
+  personalRating: null,
+  totalSeasons: 4,
+  totalEpisodes: 63,
+  episodeRuntimeDisplay: "~24 min",
+  confirmedWatchedMinutes: 0,
+  estimatedTotalMinutes: 1512,
+  episodeDataVerified: true,
+  seasons: [
+    { seasonNumber: 1, episodeCount: 26, episodes: [] },
+    { seasonNumber: 2, episodeCount: 18, episodes: [] },
+    { seasonNumber: 3, episodeCount: 11, episodes: [] },
+    { seasonNumber: 4, episodeCount: 8, episodes: [] }
+  ]
+}
 ];
 
 const animatedCollections = [
