@@ -35035,6 +35035,81 @@ const movieLibrary = [
         ]
       }
     ]
+  },
+  {
+    "id": "final-destination-bloodlines-2025",
+    "imdbId": "tt9619824",
+    "title": "Final Destination: Bloodlines",
+    "type": "movie",
+    "year": 2025,
+    "endYear": null,
+    "releaseDate": "May 16, 2025",
+    "genres": [
+      "Comedy",
+      "Horror",
+      "Thriller"
+    ],
+    "director": "Zach Lipovsky and Adam B. Stein",
+    "cast": [
+      "Kaitlyn Santa Juana",
+      "Teo Briones",
+      "Rya Kihlstedt",
+      "Richard Harmon",
+      "Owen Patrick Joyner",
+      "Anna Lore",
+      "Tony Todd"
+    ],
+    "runtime": 110,
+    "imdbRating": 6.7,
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzc3OWFhZWItMTE2Yy00N2NmLTg1YTktNGVlNDY0ODQ5YjNlXkEyXkFqcGc@._V1_.jpg",
+    "language": "English",
+    "country": "United States",
+    "franchise": "Final Destination",
+    "sourceSection": "Standalone Movies",
+    "isDuplicate": false,
+    "duplicateOf": null,
+    "duplicateNote": null,
+    "note": null,
+    "dateAdded": "2026-12-20",
+    "watchedDate": null,
+    "personalRating": null,
+    "viewingSessions": null
+  },
+  {
+    "id": "the-dictator-2012",
+    "imdbId": "tt1645170",
+    "title": "The Dictator",
+    "type": "movie",
+    "year": 2012,
+    "endYear": null,
+    "releaseDate": "May 16, 2012",
+    "genres": [
+      "Comedy"
+    ],
+    "director": "Larry Charles",
+    "cast": [
+      "Sacha Baron Cohen",
+      "Anna Faris",
+      "Ben Kingsley",
+      "Jason Mantzoukas",
+      "Sayed Badreya",
+      "Aasif Mandvi"
+    ],
+    "runtime": 83,
+    "imdbRating": 6.5,
+    "poster": "https://m.media-amazon.com/images/M/MV5BM2IwMDM3ZmQtNjQ3NS00OTFiLWI5YzEtYWE3YjI5NTk3YzkwXkEyXkFqcGc@._V1_.jpg",
+    "language": "English",
+    "country": "United States",
+    "franchise": null,
+    "sourceSection": "Standalone Movies",
+    "isDuplicate": false,
+    "duplicateOf": null,
+    "duplicateNote": null,
+    "note": null,
+    "dateAdded": "2026-12-20",
+    "watchedDate": null,
+    "personalRating": null,
+    "viewingSessions": null
   }
 ];
 
