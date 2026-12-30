@@ -28,7 +28,7 @@
       <circle cx="720" cy="450" r="480" fill="none" stroke="currentColor" stroke-width="0.5" opacity="0.12"/>
     </svg>
 
-    <!-- Horror Vector Backdrop: Dead branches, cracked corner web, eerie moon halo & mist -->
+    <!-- Horror Vector Backdrop -->
     <svg class="theme-vector theme-vector--horror" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
       <defs>
         <radialGradient id="bloodMoon" cx="82%" cy="18%" r="28%">
@@ -38,34 +38,29 @@
         </radialGradient>
       </defs>
       <rect width="1440" height="900" fill="url(#bloodMoon)"/>
-      <!-- Blood moon & occult rings -->
       <circle cx="1180" cy="160" r="64" fill="none" stroke="#ef4444" stroke-width="1" opacity="0.25"/>
       <circle cx="1180" cy="160" r="88" fill="none" stroke="#991b1b" stroke-width="0.7" stroke-dasharray="3 7" opacity="0.28"/>
-      <!-- Top-left fractured web / scratch lines -->
       <g stroke="#dc2626" stroke-width="0.8" fill="none" opacity="0.22">
         <path d="M0,0 L210,140 M0,0 L120,240 M0,0 L290,55 M0,0 L45,290"/>
         <path d="M60,40 Q85,80 40,120 M115,76 Q145,135 80,185 M170,112 Q205,185 110,240"/>
       </g>
-      <!-- Bottom-left gnarled dead branches -->
       <g stroke="#7f1d1d" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.32">
         <path d="M-20,910 C40,780 90,700 175,610"/>
         <path d="M85,720 C120,670 185,660 245,620"/>
         <path d="M135,655 C140,600 165,555 205,515"/>
         <path d="M40,805 C95,785 145,795 190,775"/>
       </g>
-      <!-- Bottom-right jagged gothic spires / dead branches -->
       <g stroke="#991b1b" stroke-width="1.6" stroke-linecap="round" fill="none" opacity="0.26">
         <path d="M1460,910 C1380,785 1310,715 1235,635"/>
         <path d="M1345,745 C1295,710 1245,715 1190,680"/>
         <path d="M1285,685 C1275,630 1245,585 1200,550"/>
       </g>
-      <!-- Subtle scratch marks -->
       <g stroke="#ef4444" stroke-width="1.1" opacity="0.16">
         <path d="M640,120 L668,205 M658,112 L686,200 M676,122 L702,196"/>
       </g>
     </svg>
 
-    <!-- Sci-Fi Vector Backdrop: Orbital rings & cyber grid -->
+    <!-- Sci-Fi Vector Backdrop -->
     <svg class="theme-vector theme-vector--sci-fi" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
       <g stroke="currentColor" fill="none" opacity="0.2">
         <ellipse cx="720" cy="450" rx="560" ry="180" stroke-width="0.9" transform="rotate(-12 720 450)"/>
@@ -76,7 +71,7 @@
       </g>
     </svg>
 
-    <!-- Thriller Vector Backdrop: Noir blinds & radar arcs -->
+    <!-- Thriller Vector Backdrop -->
     <svg class="theme-vector theme-vector--thriller" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
       <g stroke="currentColor" fill="none" opacity="0.16">
         <path d="M0,140 L1440,60 M0,220 L1440,140 M0,300 L1440,220 M0,380 L1440,300" stroke-width="1"/>
@@ -85,7 +80,7 @@
       </g>
     </svg>
 
-    <!-- Fantasy Vector Backdrop: Celestial astrolabe -->
+    <!-- Fantasy Vector Backdrop -->
     <svg class="theme-vector theme-vector--fantasy" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
       <g stroke="currentColor" fill="none" opacity="0.18">
         <circle cx="1180" cy="220" r="190" stroke-width="0.9"/>
@@ -113,25 +108,12 @@
 
   <header class="site-header">
     <div class="header-inner">
-      <div class="brand">
-        <span class="brand-mark" aria-hidden="true">◈</span>
-        <div>
-          <h1 class="brand-title">CineArchive</h1>
-          <p class="brand-subtitle">Personal Watchlist &amp; Viewing Chronicle</p>
-        </div>
-      </div>
-
-      <div class="header-meta">
-        <span class="theme-indicator" id="active-theme-badge">
-          <span class="theme-dot" aria-hidden="true"></span>
-          <span id="active-theme-label">Cinematic Dark</span>
-        </span>
-      </div>
+      <h1 class="brand-title">CineArchive</h1>
+      <span id="active-theme-label" class="sr-only">Cinematic Dark</span>
     </div>
   </header>
 
   <main class="main-container">
-    <!-- Overview Statistics Dashboard -->
     <section class="stats-section" aria-label="Library statistics">
       <div class="stats-grid" id="stats-grid">
         <div class="stat-card stat-card--primary">
@@ -147,17 +129,12 @@
         <div class="stat-card">
           <span class="stat-label">TV Series</span>
           <strong class="stat-value" id="stat-series">—</strong>
-          <span class="stat-sub">Live-action &amp; mini</span>
+          <span class="stat-sub" id="stat-series-sub">Live-action &amp; mini</span>
         </div>
         <div class="stat-card">
           <span class="stat-label">Anime</span>
           <strong class="stat-value" id="stat-anime">—</strong>
           <span class="stat-sub">Series</span>
-        </div>
-        <div class="stat-card">
-          <span class="stat-label">Seasons &amp; Eps</span>
-          <strong class="stat-value" id="stat-seasons-eps">—</strong>
-          <span class="stat-sub" id="stat-eps-sub">Episodes watched</span>
         </div>
         <div class="stat-card stat-card--wide">
           <span class="stat-label">Total Watch Time</span>
@@ -172,7 +149,6 @@
       </div>
     </section>
 
-    <!-- Search, Filters & Sorting -->
     <search class="controls-section" aria-label="Search and filter library">
       <div class="controls-top">
         <div class="search-box">
@@ -210,69 +186,84 @@
             <option value="runtime-desc">Runtime / Duration</option>
           </select>
         </div>
+
+        <button type="button" id="filter-toggle" class="filter-toggle" aria-expanded="false" aria-controls="filter-panel">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M4 6h16M7 12h10m-7 6h4" />
+          </svg>
+          <span>Filters</span>
+          <span id="filter-count" class="filter-count" hidden>0</span>
+          <span class="filter-chevron" aria-hidden="true">⌄</span>
+        </button>
       </div>
 
-      <!-- Genre Atmosphere Pills (Multi-select) -->
-      <div class="genre-bar">
-        <span class="genre-bar-label">Genre Atmosphere</span>
-        <div class="genre-pills" id="genre-pills" role="group" aria-label="Filter by genre"></div>
-      </div>
-
-      <!-- Secondary Facet Filters -->
-      <div class="facets-row">
-        <div class="facet-group">
-          <label for="filter-year" class="facet-label">Year</label>
-          <select id="filter-year" class="control-select control-select--sm">
-            <option value="">All Years</option>
-          </select>
+      <div class="filter-panel" id="filter-panel" hidden>
+        <div class="filter-panel-heading">
+          <div>
+            <h2>Refine your archive</h2>
+            <p>Choose a genre or narrow titles by details.</p>
+          </div>
+          <button type="button" id="reset-filters-btn" class="reset-btn" hidden>Clear filters</button>
         </div>
 
-        <div class="facet-group">
-          <label for="filter-director" class="facet-label">Director / Creator</label>
-          <select id="filter-director" class="control-select control-select--sm">
-            <option value="">All Directors</option>
-          </select>
+        <div class="genre-bar">
+          <span class="genre-bar-label">Genre</span>
+          <div class="genre-pills" id="genre-pills" role="group" aria-label="Filter by genre"></div>
         </div>
 
-        <div class="facet-group">
-          <label for="filter-actor" class="facet-label">Cast Member</label>
-          <select id="filter-actor" class="control-select control-select--sm">
-            <option value="">All Actors</option>
-          </select>
+        <div class="facets-row">
+          <div class="facet-group">
+            <label for="filter-year" class="facet-label">Year</label>
+            <select id="filter-year" class="control-select control-select--sm">
+              <option value="">All Years</option>
+            </select>
+          </div>
+
+          <div class="facet-group">
+            <label for="filter-director" class="facet-label">Director / Creator</label>
+            <select id="filter-director" class="control-select control-select--sm">
+              <option value="">All Directors</option>
+            </select>
+          </div>
+
+          <div class="facet-group">
+            <label for="filter-actor" class="facet-label">Cast Member</label>
+            <select id="filter-actor" class="control-select control-select--sm">
+              <option value="">All Actors</option>
+            </select>
+          </div>
+
+          <div class="facet-group">
+            <label for="filter-rating" class="facet-label">Minimum IMDb</label>
+            <select id="filter-rating" class="control-select control-select--sm">
+              <option value="">Any Rating</option>
+              <option value="8.5">8.5+</option>
+              <option value="8.0">8.0+</option>
+              <option value="7.5">7.5+</option>
+              <option value="7.0">7.0+</option>
+              <option value="6.0">6.0+</option>
+            </select>
+          </div>
+
+          <div class="facet-group">
+            <label for="filter-language" class="facet-label">Language</label>
+            <select id="filter-language" class="control-select control-select--sm">
+              <option value="">All Languages</option>
+            </select>
+          </div>
         </div>
 
-        <div class="facet-group">
-          <label for="filter-rating" class="facet-label">Min IMDb</label>
-          <select id="filter-rating" class="control-select control-select--sm">
-            <option value="">Any Rating</option>
-            <option value="8.5">8.5+</option>
-            <option value="8.0">8.0+</option>
-            <option value="7.5">7.5+</option>
-            <option value="7.0">7.0+</option>
-            <option value="6.0">6.0+</option>
-          </select>
-        </div>
-
-        <div class="facet-group">
-          <label for="filter-language" class="facet-label">Language</label>
-          <select id="filter-language" class="control-select control-select--sm">
-            <option value="">All Languages</option>
-          </select>
-        </div>
-
-        <button type="button" id="reset-filters-btn" class="reset-btn" hidden>Reset Filters</button>
-      </div>
-
-      <div class="results-bar">
-        <p class="results-count" id="results-count" aria-live="polite">Loading library...</p>
         <label class="toggle-duplicates">
           <input type="checkbox" id="toggle-show-duplicates" checked>
           <span>Show duplicate entries</span>
         </label>
       </div>
+
+      <div class="results-bar">
+        <p class="results-count" id="results-count" aria-live="polite">Loading library...</p>
+      </div>
     </search>
 
-    <!-- Main Poster Grid -->
     <section class="library-section" aria-label="Poster library">
       <div class="poster-grid" id="poster-grid"></div>
       <div class="empty-state" id="empty-state" hidden>
@@ -281,14 +272,12 @@
         <button type="button" class="btn-primary" id="empty-reset-btn">Clear all filters</button>
       </div>
     </section>
-
   </main>
 
   <footer class="site-footer">
-    <p>CineArchive &bull; Built from your 40-page personal watchlist (Updated 2 May 2026) &bull; Static HTML/CSS/JS</p>
+    <p>CineArchive &bull; Your personal screen archive</p>
   </footer>
 
-  <!-- Detailed Title Modal -->
   <dialog id="detail-dialog" class="detail-dialog" closedby="any" aria-labelledby="detail-title">
     <div class="dialog-shell">
       <button type="button" id="dialog-close-btn" class="dialog-close" aria-label="Close title details">
