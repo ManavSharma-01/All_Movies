@@ -35011,6 +35011,33 @@ const movieLibrary = [
     { seasonNumber: 3, episodeCount: 11, episodes: [] },
     { seasonNumber: 4, episodeCount: 8, episodes: [] }
   ]
+},
+{
+  id: "the-dictator-2012",
+  imdbId: "tt1645170",
+  title: "The Dictator",
+  type: "movie",
+  year: 2012,
+  endYear: null,
+  releaseDate: "May 16, 2012",
+  genres: ["Comedy"],
+  director: "Larry Charles",
+  cast: ["Sacha Baron Cohen", "Anna Faris", "Ben Kingsley", "John C. Reilly"],
+  runtime: 83,
+  imdbRating: 6.5,
+  poster: "https://public-website-assets.paramountpictures.com/paramount2025/s3fs-public/styles/poster_medium/public/dictator_theatrical_en_1400x2100.jpg?itok=G_oZk8ck",
+  language: "English, Hebrew, Arabic",
+  country: "United Kingdom, United States",
+  franchise: null,
+  sourceSection: "Standalone Movies",
+  isDuplicate: false,
+  duplicateOf: null,
+  duplicateNote: null,
+  note: null,
+  dateAdded: "2026-12-30",
+  watchedDate: null,
+  personalRating: null,
+  viewingSessions: 0
 }
 ];
 
