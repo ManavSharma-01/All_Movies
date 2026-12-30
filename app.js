@@ -43,6 +43,9 @@
     resultsCount: document.getElementById("results-count"),
     searchInput: document.getElementById("search-input"),
     sortSelect: document.getElementById("sort-select"),
+    filterToggle: document.getElementById("filter-toggle"),
+    filterPanel: document.getElementById("filter-panel"),
+    filterCount: document.getElementById("filter-count"),
     genrePills: document.getElementById("genre-pills"),
     filterYear: document.getElementById("filter-year"),
     filterDirector: document.getElementById("filter-director"),
@@ -61,14 +64,15 @@
     statDuplicatesNote: document.getElementById("stat-duplicates-note"),
     statMovies: document.getElementById("stat-movies"),
     statSeries: document.getElementById("stat-series"),
+    statSeriesSub: document.getElementById("stat-series-sub"),
     statAnime: document.getElementById("stat-anime"),
-    statSeasonsEps: document.getElementById("stat-seasons-eps"),
-    statEpsSub: document.getElementById("stat-eps-sub"),
     statWatchHours: document.getElementById("stat-watch-hours"),
     statWatchDays: document.getElementById("stat-watch-days"),
     statAvgRating: document.getElementById("stat-avg-rating"),
     statRatedCount: document.getElementById("stat-rated-count"),
   };
+
+  let cardRevealObserver = null;
 
   function loadPersonalRatings() {
     try {
@@ -202,9 +206,8 @@
       duplicateCount > 0 ? `+${duplicateCount} duplicate entries flagged` : "Unique titles";
     els.statMovies.textContent = movies.length.toLocaleString();
     els.statSeries.textContent = series.length.toLocaleString();
+    els.statSeriesSub.textContent = `${totalSeasons.toLocaleString()} seasons · ${confirmedEpisodes.toLocaleString()} episodes`;
     els.statAnime.textContent = anime.length.toLocaleString();
-    els.statSeasonsEps.textContent = `${totalSeasons}S / ${confirmedEpisodes.toLocaleString()}E`;
-    els.statEpsSub.textContent = "Confirmed seasons & episodes";
     els.statWatchHours.textContent = `${confirmedHours.toLocaleString()} hrs`;
     els.statWatchDays.textContent =
       estimatedHours > confirmedHours
@@ -436,8 +439,60 @@
       state.director !== "" ||
       state.actor !== "" ||
       state.minRating !== "" ||
-      state.language !== ""
+      state.language !== "" ||
+      !state.showDuplicates
     );
+  }
+
+  function syncFilterControl() {
+    const activeCount =
+      state.genres.size +
+      Number(Boolean(state.year)) +
+      Number(Boolean(state.director)) +
+      Number(Boolean(state.actor)) +
+      Number(Boolean(state.minRating)) +
+      Number(Boolean(state.language)) +
+      Number(!state.showDuplicates);
+
+    els.filterCount.textContent = String(activeCount);
+    els.filterCount.hidden = activeCount === 0;
+    els.filterToggle.classList.toggle("is-active", activeCount > 0);
+    els.filterToggle.setAttribute("aria-expanded", String(!els.filterPanel.hidden));
+  }
+
+  function getCardTheme(item) {
+    for (const genre of item.genres || []) {
+      const key = String(genre).toLowerCase();
+      if (GENRE_THEME_MAP[key]) return GENRE_THEME_MAP[key].theme;
+      if (key === "science fiction" || key === "science-fiction") return "sci-fi";
+      if (key === "animated" || key === "animation") return "animation";
+    }
+    if (item.type === "anime") return "animation";
+    return "default";
+  }
+
+  function revealPosterCards() {
+    const cards = els.posterGrid.querySelectorAll(".poster-card");
+    if (cardRevealObserver) cardRevealObserver.disconnect();
+
+    if (
+      !("IntersectionObserver" in window) ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    ) {
+      cards.forEach((card) => card.classList.add("is-visible"));
+      return;
+    }
+
+    cardRevealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: "0px 0px 80px 0px", threshold: 0.08 });
+
+    cards.forEach((card) => cardRevealObserver.observe(card));
   }
 
   // =========================================================================
@@ -447,6 +502,7 @@
     const items = getFilteredAndSorted();
     els.resetBtn.hidden = !hasActiveFilters();
     els.resultsCount.textContent = `Showing ${items.length} of ${movieLibrary.length} entries`;
+    syncFilterControl();
 
     if (items.length === 0) {
       els.posterGrid.innerHTML = "";
@@ -465,12 +521,7 @@
             : item.type === "series"
             ? "badge-type--series"
             : "";
-        const ratingBadge =
-          typeof item.imdbRating === "number"
-            ? `<span class="badge-rating" aria-label="IMDb rating ${item.imdbRating}">★ ${item.imdbRating.toFixed(
-                1
-              )}</span>`
-            : "";
+        const ratingText = typeof item.imdbRating === "number" ? `★ ${item.imdbRating.toFixed(1)}` : "IMDb N/A";
         const dupBadge = item.isDuplicate
           ? `<span class="badge-duplicate">Duplicate</span>`
           : "";
@@ -484,11 +535,12 @@
             ? `${item.totalSeasons} Season${item.totalSeasons > 1 ? "s" : ""}`
             : "Series";
         const loadingAttr = idx < 12 ? "eager" : "lazy";
+        const cardTheme = getCardTheme(item);
 
         return `
           <article class="poster-card" tabindex="0" role="button" data-id="${escapeHtml(
             item.id
-          )}" aria-label="${escapeHtml(item.title)} (${item.year || "Year N/A"})">
+          )}" data-card-theme="${cardTheme}" style="--reveal-delay: ${Math.min(idx % 16, 15) * 32}ms" aria-label="${escapeHtml(item.title)} (${item.year || "Year N/A"})">
             <div class="poster-frame">
               <img
                 class="poster-img"
@@ -499,22 +551,19 @@
                 height="450"
                 onerror="this.onerror=null;this.src='${FALLBACK_POSTER}';"
               >
-              <div class="card-badges-top">
-                <span class="badge-type ${typeClass}">${typeLabel}</span>
-                ${ratingBadge}
-              </div>
               ${dupBadge}
               <div class="poster-overlay" aria-hidden="true">
-                <p class="overlay-director">${escapeHtml(item.director || "Not available")}</p>
-                <p class="overlay-runtime">${escapeHtml(runtimeStr)}</p>
-                <span class="overlay-cta">View Details →</span>
-              </div>
-            </div>
-            <div class="card-meta">
-              <h2 class="card-title">${escapeHtml(item.title)}</h2>
-              <div class="card-sub">
-                <span class="card-year">${item.year || "N/A"}</span>
-                <span class="card-genres">${escapeHtml(genresText)}</span>
+                <h2 class="overlay-title">${escapeHtml(item.title)}</h2>
+                <p class="overlay-summary">
+                  <span class="overlay-type ${typeClass}">${typeLabel}</span>
+                  <span class="overlay-year">${item.year || "Year N/A"}</span>
+                  <span class="overlay-rating">${ratingText}</span>
+                </p>
+                <div class="overlay-more">
+                  <p class="overlay-director">${escapeHtml(item.director || "Not available")}</p>
+                  <p class="overlay-runtime">${escapeHtml(runtimeStr)}${genresText ? ` · ${escapeHtml(genresText)}` : ""}</p>
+                  <span class="overlay-cta">View details <span aria-hidden="true">↗</span></span>
+                </div>
               </div>
             </div>
           </article>
@@ -523,6 +572,7 @@
       .join("");
 
     els.posterGrid.innerHTML = html;
+    revealPosterCards();
   }
 
   // =========================================================================
@@ -717,6 +767,26 @@
       renderLibrary();
     });
 
+    els.filterToggle.addEventListener("click", () => {
+      els.filterPanel.hidden = !els.filterPanel.hidden;
+      syncFilterControl();
+    });
+
+    document.addEventListener("pointerdown", (e) => {
+      if (!els.filterPanel.hidden && !e.target.closest(".controls-section")) {
+        els.filterPanel.hidden = true;
+        syncFilterControl();
+      }
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !els.filterPanel.hidden) {
+        els.filterPanel.hidden = true;
+        syncFilterControl();
+        els.filterToggle.focus();
+      }
+    });
+
     document.querySelectorAll(".type-pill").forEach((btn) => {
       btn.addEventListener("click", () => {
         document.querySelectorAll(".type-pill").forEach((b) => b.classList.remove("is-active"));
@@ -785,12 +855,14 @@
       state.actor = "";
       state.minRating = "";
       state.language = "";
+      state.showDuplicates = true;
       els.searchInput.value = "";
       els.filterYear.value = "";
       els.filterDirector.value = "";
       els.filterActor.value = "";
       els.filterRating.value = "";
       els.filterLanguage.value = "";
+      els.toggleDuplicates.checked = true;
       document.querySelectorAll(".type-pill").forEach((b) => {
         b.classList.toggle("is-active", b.dataset.type === "all");
       });
