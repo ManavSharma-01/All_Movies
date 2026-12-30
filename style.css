@@ -1948,6 +1948,37 @@ body {
   }
 }
 
+.poster-overlay,
+.poster-card:hover .poster-overlay,
+.poster-card:focus-visible .poster-overlay {
+  background: transparent;
+  backdrop-filter: none;
+  isolation: isolate;
+}
+
+.poster-overlay::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    rgba(8, 8, 9, 0) 0%,
+    rgba(8, 8, 9, 0.2) 24%,
+    rgba(8, 8, 9, 0.65) 60%,
+    rgba(8, 8, 9, 0.94) 100%
+  );
+  backdrop-filter: blur(6px);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 42%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 42%);
+}
+
+.poster-overlay > * {
+  position: relative;
+  z-index: 1;
+}
+
 #stat-watch-days,
 #stat-duplicates-note {
   display: none;
