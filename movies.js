@@ -34854,7 +34854,188 @@ const movieLibrary = [
       ]
     }
   ]
-}
+},
+{
+    "id": "final-destination-5-2011",
+    "imdbId": "tt1622979",
+    "title": "Final Destination 5",
+    "type": "movie",
+    "year": 2011,
+    "endYear": null,
+    "releaseDate": "August 12, 2011",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "director": "Steven Quale",
+    "cast": [
+      "Nicholas D'Agosto",
+      "Emma Bell",
+      "Miles Fisher",
+      "Arlen Escarpeta",
+      "David Koechner",
+      "Tony Todd"
+    ],
+    "runtime": 92,
+    "imdbRating": 5.9,
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTgyOTExNDc1M15BMl5BanBnXkFtZTcwMDA0MTA4NQ@@._V1_.jpg",
+    "language": "English",
+    "country": "United States",
+    "franchise": "Final Destination",
+    "sourceSection": "Standalone Movies",
+    "isDuplicate": false,
+    "duplicateOf": null,
+    "duplicateNote": null,
+    "note": null,
+    "dateAdded": "2026-12-20",
+    "watchedDate": null,
+    "personalRating": null,
+    "viewingSessions": null
+  },
+  {
+    "id": "wrong-turn-2003",
+    "imdbId": "tt0295700",
+    "title": "Wrong Turn",
+    "type": "movie",
+    "year": 2003,
+    "endYear": null,
+    "releaseDate": "May 30, 2003",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "director": "Rob Schmidt",
+    "cast": [
+      "Desmond Harrington",
+      "Eliza Dushku",
+      "Emmanuelle Chriqui",
+      "Jeremy Sisto",
+      "Kevin Zegers",
+      "Lindy Booth"
+    ],
+    "runtime": 84,
+    "imdbRating": 6.1,
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGI5YWE4OTUtNTY2My00ZThmLWI5MTctM2U1YjhlODIxNTM2XkEyXkFqcGc@._V1_.jpg",
+    "language": "English",
+    "country": "United States",
+    "franchise": "Wrong Turn",
+    "sourceSection": "Standalone Movies",
+    "isDuplicate": false,
+    "duplicateOf": null,
+    "duplicateNote": null,
+    "note": null,
+    "dateAdded": "2026-12-20",
+    "watchedDate": null,
+    "personalRating": null,
+    "viewingSessions": null
+  },
+  {
+    "id": "it-welcome-to-derry-2025",
+    "imdbId": "tt19244304",
+    "title": "It: Welcome to Derry",
+    "type": "series",
+    "year": 2025,
+    "endYear": null,
+    "releaseDate": "October 26, 2025",
+    "genres": [
+      "Fantasy",
+      "Horror"
+    ],
+    "director": "Andy Muschietti",
+    "cast": [
+      "Jovan Adepo",
+      "Taylour Paige",
+      "Chris Chalk",
+      "James Remar",
+      "Stephen Rider",
+      "Madeleine Stowe",
+      "Bill Skarsgård"
+    ],
+    "runtime": null,
+    "imdbRating": 7.9,
+    "poster": "https://m.media-amazon.com/images/M/MV5BZWE0ZWM1MjUtNmYzYS00NzU3LTkxYmQtNmI3NTc0ZTY1NmVlXkEyXkFqcGc@._V1_.jpg",
+    "language": "English",
+    "country": "United States",
+    "franchise": "It",
+    "sourceSection": "TV Series",
+    "isDuplicate": false,
+    "duplicateOf": null,
+    "duplicateNote": null,
+    "note": null,
+    "dateAdded": "2026-12-20",
+    "watchedDate": null,
+    "personalRating": null,
+    "totalSeasons": 1,
+    "totalEpisodes": 8,
+    "episodeRuntimeDisplay": "~64 min",
+    "confirmedWatchedMinutes": null,
+    "estimatedTotalMinutes": 508,
+    "episodeDataVerified": true,
+    "seasons": [
+      {
+        "seasonNumber": 1,
+        "episodeCount": 8,
+        "episodes": [
+          {
+            "episodeNumber": 1,
+            "name": "The Pilot",
+            "runtime": 60,
+            "imdbRating": null,
+            "watched": null
+          },
+          {
+            "episodeNumber": 2,
+            "name": "The Thing in the Dark",
+            "runtime": 70,
+            "imdbRating": null,
+            "watched": null
+          },
+          {
+            "episodeNumber": 3,
+            "name": "Now You See It",
+            "runtime": 60,
+            "imdbRating": null,
+            "watched": null
+          },
+          {
+            "episodeNumber": 4,
+            "name": "The Great Swirling Apparatus of Our Planet's Function",
+            "runtime": 65,
+            "imdbRating": null,
+            "watched": null
+          },
+          {
+            "episodeNumber": 5,
+            "name": "29 Neibolt Street",
+            "runtime": 60,
+            "imdbRating": null,
+            "watched": null
+          },
+          {
+            "episodeNumber": 6,
+            "name": "In the Name of the Father",
+            "runtime": 60,
+            "imdbRating": null,
+            "watched": null
+          },
+          {
+            "episodeNumber": 7,
+            "name": "The Black Spot",
+            "runtime": 63,
+            "imdbRating": null,
+            "watched": null
+          },
+          {
+            "episodeNumber": 8,
+            "name": "Winter Fire",
+            "runtime": 70,
+            "imdbRating": null,
+            "watched": null
+          }
+        ]
+      }
+    ]
+  }
 ];
 
 const animatedCollections = [
