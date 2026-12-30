@@ -6865,39 +6865,6 @@ const movieLibrary = [
     "viewingSessions": 1
   },
   {
-    "id": "the-grudge-2004-dup",
-    "imdbId": "tt0391198",
-    "title": "The Grudge",
-    "type": "movie",
-    "year": 2004,
-    "endYear": null,
-    "releaseDate": "Not available",
-    "genres": [
-      "Horror",
-      "Mystery",
-      "Thriller"
-    ],
-    "director": "Takashi Shimizu",
-    "cast": [
-      "Sarah Michelle Gellar"
-    ],
-    "runtime": 91,
-    "imdbRating": 5.9,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMjIxODg1Nzc3NF5BMl5BanBnXkFtZTcwMjM0MjEzMw@@._V1_SX500.jpg",
-    "language": "Not available",
-    "country": "United States, Japan",
-    "franchise": "The Grudge Series",
-    "sourceSection": "Film Series & Franchises",
-    "isDuplicate": true,
-    "duplicateOf": "the-grudge-2004",
-    "duplicateNote": "Duplicate of Standalone entry 'The Grudge (2004)'",
-    "note": null,
-    "dateAdded": "2026-05-02",
-    "watchedDate": null,
-    "personalRating": null,
-    "viewingSessions": 0
-  },
-  {
     "id": "the-grudge-2-2006",
     "imdbId": "tt0433386",
     "title": "The Grudge 2",
@@ -7727,40 +7694,6 @@ const movieLibrary = [
     "viewingSessions": 1
   },
   {
-    "id": "anaconda-1997-dup",
-    "imdbId": "tt0118615",
-    "title": "Anaconda",
-    "type": "movie",
-    "year": 1997,
-    "endYear": null,
-    "releaseDate": "Not available",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Horror"
-    ],
-    "director": "Luis Llosa",
-    "cast": [
-      "Jennifer Lopez",
-      "Ice Cube"
-    ],
-    "runtime": 89,
-    "imdbRating": 5.0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMmU2ZGYyZDAtZGM3My00NjQ4LTlmZmQtNzY4OGRlNDFjNTE4XkEyXkFqcGc@._V1_SX500.jpg",
-    "language": "Not available",
-    "country": "United States",
-    "franchise": "Anaconda Series",
-    "sourceSection": "Film Series & Franchises",
-    "isDuplicate": true,
-    "duplicateOf": "anaconda-1997",
-    "duplicateNote": "Duplicate of Standalone entry 'Anaconda (1997)'",
-    "note": null,
-    "dateAdded": "2026-05-02",
-    "watchedDate": null,
-    "personalRating": null,
-    "viewingSessions": 0
-  },
-  {
     "id": "anacondas-the-hunt-for-the-blood-orchid-2004",
     "imdbId": "tt0366174",
     "title": "Anacondas: The Hunt for the Blood Orchid",
@@ -8156,40 +8089,6 @@ const movieLibrary = [
     "watchedDate": null,
     "personalRating": null,
     "viewingSessions": 1
-  },
-  {
-    "id": "godzilla-x-kong-the-new-empire-2024-dup",
-    "imdbId": "tt14539740",
-    "title": "Godzilla x Kong: The New Empire",
-    "type": "movie",
-    "year": 2024,
-    "endYear": null,
-    "releaseDate": "Not available",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Fantasy"
-    ],
-    "director": "Adam Wingard",
-    "cast": [
-      "Rebecca Hall",
-      "Dan Stevens"
-    ],
-    "runtime": 115,
-    "imdbRating": 6.0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNjk5MTIwMTEtMGUzZi00OGNkLTk4MDAtOTBkZjQxMzI1MTVkXkEyXkFqcGc@._V1_SX500.jpg",
-    "language": "Not available",
-    "country": "United States, Australia, United Kingdom",
-    "franchise": "Monsterverse (Godzilla / Kong)",
-    "sourceSection": "Film Series & Franchises",
-    "isDuplicate": true,
-    "duplicateOf": "godzilla-x-kong-the-new-empire-2024",
-    "duplicateNote": "Duplicate of Standalone entry 'Godzilla x Kong: The New Empire (2024)'",
-    "note": null,
-    "dateAdded": "2026-05-02",
-    "watchedDate": null,
-    "personalRating": null,
-    "viewingSessions": 0
   },
   {
     "id": "squid-game-2021",
